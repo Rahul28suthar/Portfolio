@@ -1,0 +1,51 @@
+#page-5 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  padding-bottom: 8vh;
+  background-color: #121212;
+  font-weight: bold;
+}
+
+#page-5 h1 {
+  color: white;
+  font-size: 8vmax;
+  padding: 5vh 6vw;
+}
+
+#p5-bottom {
+  color: white;
+}
+
+#p5-bottom i {
+  color: #fa5a5a;
+}
+
+#insta {
+  color: #f6ba53;
+}
+
+#insta:hover {
+  text-decoration: line-through;
+
+}
+
+#linkedin {
+  color: #fa5a5a;
+}
+
+#linkedin:hover {
+  text-decoration: line-through;
+  
+}
+
+#mail {
+  color: #38cdfa;
+}
+
+#mail:hover {
+  text-decoration: line-through;
+  
+}
